@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Host Desk &amp; Admin — Happenstance | Powai, Mumbai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="admin-body">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="wordmark" aria-label="Back to Happenstance Landing Page">
+        <span class="wordmark-text">Happenstance</span>
+        <span class="wordmark-sub">Host Desk &amp; Reservations</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Admin Navigation">
+        <ul>
+          <li><a href="index.html">View Public Site</a></li>
+          <li><button type="button" id="logout-btn" class="btn btn-outline btn-sm is-hidden">Lock Desk</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="container">
+      <!-- Passcode Gate -->
+      <section class="admin-gate" id="admin-gate">
+        <span class="section-tag">Host Desk Access</span>
+        <h1 class="section-heading">Sign in to manage reservations.</h1>
+        <p class="gate-copy">
+          Enter the host desk passcode to view bookings from your Google Sheet and update table statuses.
+        </p>
+
+        <form id="admin-login-form" class="gate-form">
+          <div class="form-group">
+            <label for="admin-passcode">Admin Passcode</label>
+            <input
+              type="password"
+              id="admin-passcode"
+              name="passcode"
+              placeholder="Enter passcode"
+              required
+              autocomplete="current-password"
+            />
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit" id="login-btn">Unlock Host Desk</button>
+          <p class="gate-hint">Default passcode in <code>google-apps-script.js</code>: <code>happenstance2026</code></p>
+          <div class="form-status" id="login-status" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <!-- Admin Dashboard -->
+      <section class="admin-dashboard is-hidden" id="admin-dashboard">
+        <div class="dashboard-header">
+          <div>
+            <span class="section-tag">Live Google Sheet Sync</span>
+            <h1 class="section-heading">Reservations Ledger</h1>
+          </div>
+          <div class="dashboard-actions">
+            <button type="button" class="btn btn-outline btn-sm" id="refresh-btn">Refresh</button>
+            <button type="button" class="btn btn-primary btn-sm" id="export-csv-btn">Export CSV</button>
+          </div>
+        </div>
+
+        <div class="demo-banner is-hidden" id="demo-banner">
+          <strong>Preview Mode:</strong> <code>GOOGLE_SHEET_WEBAPP_URL</code> is not configured in <code>config.js</code> yet. Showing sample reservations so you can test filtering and status updates.
+        </div>
+
+        <!-- Summary Metrics -->
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <span class="metric-label">Total Bookings</span>
+            <strong class="metric-value" id="metric-total">0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Total Covers</span>
+            <strong class="metric-value" id="metric-guests">0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Pending</span>
+            <strong class="metric-value metric-pending" id="metric-pending">0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Confirmed</span>
+            <strong class="metric-value metric-confirmed" id="metric-confirmed">0</strong>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters-bar">
+          <div class="filter-field">
+            <label for="filter-search">Search Guest / Phone / Email</label>
+            <input type="search" id="filter-search" placeholder="e.g. Aarav, 98200, Canopy..." />
+          </div>
+          <div class="filter-field">
+            <label for="filter-date">Date</label>
+            <input type="date" id="filter-date" />
+          </div>
+          <div class="filter-field">
+            <label for="filter-status">Status</label>
+            <select id="filter-status">
+              <option value="all">All Statuses</option>
+              <option value="Pending">Pending</option>
+              <option value="Confirmed">Confirmed</option>
+              <option value="Seated">Seated</option>
+              <option value="Cancelled">Cancelled</option>
+            </select>
+          </div>
+          <div class="filter-field filter-reset">
+            <button type="button" class="btn btn-outline btn-sm" id="clear-filters-btn">Clear</button>
+          </div>
+        </div>
+
+        <div class="form-status" id="dashboard-status" role="status" aria-live="polite"></div>
+
+        <!-- Reservations Table -->
+        <div class="table-wrap">
+          <table class="reservations-table">
+            <thead>
+              <tr>
+                <th>Date &amp; Time</th>
+                <th>Guest</th>
+                <th>Contact</th>
+                <th>Guests</th>
+                <th>Seating</th>
+                <th>Notes</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="reservations-tbody">
+              <tr>
+                <td colspan="7" class="empty-cell">Loading reservations...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

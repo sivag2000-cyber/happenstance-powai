@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happenstance — Asian Restaurant | Powai, Mumbai</title>
+  <meta name="description" content="Happenstance is an intimate Asian restaurant in Powai, Mumbai, founded by Chef Jj. Seasonal plates, pleated dumplings, structured desserts, and a canopy garden." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark" aria-label="Happenstance Home">
+        <span class="wordmark-text">Happenstance</span>
+        <span class="wordmark-sub">Powai, Mumbai</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#chef">Chef Jj</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#visit">Visit &amp; Seating</a></li>
+          <li><a href="#reserve" class="nav-cta">Reserve a Table</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Asian Restaurant &nbsp;&middot;&nbsp; Near Hiranandani Gardens, Powai</p>
+        <h1 class="hero-title">Find your <em>Happenstance.</em></h1>
+        <p class="hero-lead">
+          Six hours in a friend's kitchen, homemade dim sum, and a bungalow in Powai.
+          Food meant to be shared in a warm room, never boxed and delivered.
+        </p>
+        <div class="hero-actions">
+          <a href="#reserve" class="btn btn-primary">Book a Table</a>
+          <a href="#menu" class="btn btn-outline">Explore the Menu</a>
+        </div>
+        <div class="hero-meta">
+          <span>Tue – Sun</span>
+          <span class="dot">&middot;</span>
+          <span>90 Covers</span>
+          <span class="dot">&middot;</span>
+          <span>Dry Restaurant</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="section section-alt" id="story">
+      <div class="container split-layout">
+        <div class="split-label">
+          <span class="section-tag">01 / Our Story</span>
+          <h2 class="section-heading">Everything good started by accident.</h2>
+        </div>
+        <div class="split-content">
+          <p class="lead-para">
+            Jj graduated in cakery. He never planned to run a restaurant.
+          </p>
+          <p>
+            One evening in a Cantonese friend's kitchen in Powai changed that — six hours, homemade dim sum, and a realisation that food is best when it's shared in a room, not boxed and delivered.
+          </p>
+          <p>
+            He signed a lease on a bungalow near Hiranandani Gardens soon after. The name <em>Happenstance</em> was his first decision. Everything else followed by accident, the way the best things do.
+          </p>
+          <blockquote class="story-stamp">
+            <span>Stamped inside every kraft lid:</span>
+            <strong>&ldquo;Find your Happenstance.&rdquo;</strong>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chef Profile Section -->
+    <section class="section" id="chef">
+      <div class="container chef-card">
+        <div class="chef-badge">
+          <div class="chef-monogram" aria-hidden="true">Jj</div>
+          <p class="chef-role">Founder &amp; Head Chef</p>
+          <p class="chef-rule">30+ trials per dish</p>
+        </div>
+        <div class="chef-bio">
+          <span class="section-tag">02 / Chef &amp; Owner</span>
+          <h2 class="section-heading">Jj — Cakery precision meets Asian kitchens.</h2>
+          <p>
+            Trained in cakery and confectionery, Jj is self-taught in Asian cuisines through years of travel across India, Thailand, and Japan.
+          </p>
+          <p>
+            His patisserie background shows in the quiet discipline of every plate — the pleated dumplings, the structured desserts, the broths reduced with a baker's patience. No dish goes on the menu until he's made it at least thirty times.
+          </p>
+          <div class="chef-pillars">
+            <div class="pillar">
+              <span class="pillar-title">Travels</span>
+              <span class="pillar-desc">India, Thailand &amp; Japan</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar-title">Discipline</span>
+              <span class="pillar-desc">Patisserie-trained technique</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar-title">Standard</span>
+              <span class="pillar-desc">Thirty iterations before service</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Highlights Section -->
+    <section class="section section-paper" id="menu">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">03 / Menu Highlights</span>
+          <h2 class="section-heading">Seasonal plates, built from scratch.</h2>
+          <p class="section-sub">
+            Menus change with the season. Vegetarian options are marked <strong>(V)</strong>. Happenstance is a dry restaurant.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="menu-tabs" role="tablist" aria-label="Menu Categories">
+          <button class="menu-tab active" role="tab" aria-selected="true" data-category="all">All Highlights</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="begin">To Begin</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="mains">Mains &amp; Sharing</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="desserts">The Cakery Chapter</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="drinks">Drinks</button>
+        </div>
+
+        <div class="menu-grid">
+          <!-- To Begin -->
+          <div class="menu-group" data-group="begin">
+            <h3 class="menu-group-title">To Begin</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Edamame Chaat <span class="veg-badge" title="Vegetarian">(V)</span></span>
+                  <span class="dish-price">&#8377;380</span>
+                </div>
+                <p class="dish-desc">Tamarind, raw mango, chaat masala, sesame oil</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Steamed Crab &amp; Coconut Dumplings</span>
+                  <span class="dish-price">&#8377;780</span>
+                </div>
+                <p class="dish-desc">Blue swimmer crab, coconut cream, lemongrass broth</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Crispy Chilli Prawn Skewers</span>
+                  <span class="dish-price">&#8377;820</span>
+                </div>
+                <p class="dish-desc">Bird's eye chilli, garlic, lime — charcoal grilled</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Mains & Sharing -->
+          <div class="menu-group" data-group="mains">
+            <h3 class="menu-group-title">Mains &amp; Sharing</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Miso-Brined Duck Breast</span>
+                  <span class="dish-price">&#8377;1,480</span>
+                </div>
+                <p class="dish-desc">Tamarind jus, lotus root chips, micro shiso</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Penang Laksa</span>
+                  <span class="dish-price">&#8377;980</span>
+                </div>
+                <p class="dish-desc">Assam broth, rice noodles, prawn paste, fresh pineapple</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Malaysian Beef Rendang</span>
+                  <span class="dish-price">&#8377;1,580</span>
+                </div>
+                <p class="dish-desc">Coconut-lemongrass, saffron rice, roti jala</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Thai Green Curry with Tofu <span class="veg-badge" title="Vegetarian">(V)</span></span>
+                  <span class="dish-price">&#8377;1,080</span>
+                </div>
+                <p class="dish-desc">House-made paste, coconut milk, seasonal vegetables</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Char Siu Pork Belly</span>
+                  <span class="dish-price">&#8377;1,280</span>
+                </div>
+                <p class="dish-desc">Three-day marinade, apple slaw, bao bun</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Desserts — The Cakery Chapter -->
+          <div class="menu-group" data-group="desserts">
+            <h3 class="menu-group-title">Desserts — The Cakery Chapter</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Vietnamese Iced Coffee Panna Cotta</span>
+                  <span class="dish-price">&#8377;480</span>
+                </div>
+                <p class="dish-desc">Cold brew gel, cocoa tuile</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Black Sesame Lava Cake <span class="veg-badge" title="Vegetarian">(V)</span></span>
+                  <span class="dish-price">&#8377;560</span>
+                </div>
+                <p class="dish-desc">Molten centre, yuzu sorbet</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Mango Sticky Rice</span>
+                  <span class="dish-price">&#8377;520</span>
+                </div>
+                <p class="dish-desc">Alphonso mango, coconut cream, toasted sesame</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Drinks -->
+          <div class="menu-group" data-group="drinks">
+            <h3 class="menu-group-title">Drinks <span class="group-note">Dry restaurant</span></h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Butterfly Pea Flower Cooler</span>
+                  <span class="dish-price">&#8377;320</span>
+                </div>
+                <p class="dish-desc">Lychee, lime, soda — colour-changing</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Yuzu Lemonade</span>
+                  <span class="dish-price">&#8377;320</span>
+                </div>
+                <p class="dish-desc">Fresh yuzu, lemon syrup, sparkling water</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">Sparkling Kokum Cooler</span>
+                  <span class="dish-price">&#8377;260</span>
+                </div>
+                <p class="dish-desc">Konkan kokum, rock salt, cumin, soda</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="dish-name">House Chai</span>
+                  <span class="dish-price">&#8377;180</span>
+                </div>
+                <p class="dish-desc">Cardamom, ginger, cinnamon</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Chef's Tasting Menu Banner -->
+        <div class="tasting-banner">
+          <div class="tasting-info">
+            <span class="tasting-kicker">Chef's Tasting Menu</span>
+            <h3>Seven courses from Jj's kitchen</h3>
+            <p>48-hour advance booking &nbsp;&middot;&nbsp; Minimum 2 guests</p>
+          </div>
+          <div class="tasting-price">
+            <span class="price-figure">&#8377;3,500</span>
+            <span class="price-unit">per person</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location, Timings & Seating Details -->
+    <section class="section" id="visit">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">04 / Visit &amp; Seating</span>
+          <h2 class="section-heading">Ninety covers across five spaces.</h2>
+          <p class="section-sub">
+            Reservations recommended. Private dining available in The Canopy Garden.
+          </p>
+        </div>
+
+        <div class="visit-grid">
+          <!-- Location Card -->
+          <div class="info-card">
+            <h3>Location</h3>
+            <address class="address-block">
+              7, Orchard Lane, Near Hiranandani Gardens<br />
+              Powai, Mumbai — 400 076
+            </address>
+            <p class="metro-note">
+              <strong>Nearest Metro:</strong> Powai Lake Station, Line 6 (8 min walk)
+            </p>
+            <div class="contact-links">
+              <a href="mailto:hello@happenstancepowai.in">hello@happenstancepowai.in</a>
+              <span>@happenstancepowai</span>
+            </div>
+          </div>
+
+          <!-- Timings Card -->
+          <div class="info-card">
+            <h3>Timings</h3>
+            <dl class="timings-list">
+              <div class="timing-row">
+                <dt>Tuesday – Friday</dt>
+                <dd>Lunch 12:30–3 PM &nbsp;|&nbsp; Dinner 7–10:30 PM</dd>
+              </div>
+              <div class="timing-row">
+                <dt>Saturday</dt>
+                <dd>Lunch 12–3:30 PM &nbsp;|&nbsp; Dinner 7–11 PM</dd>
+              </div>
+              <div class="timing-row">
+                <dt>Sunday</dt>
+                <dd>Brunch 11:30 AM–4 PM only</dd>
+              </div>
+              <div class="timing-row closed">
+                <dt>Monday</dt>
+                <dd>Closed</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <!-- Seating Breakdown -->
+        <div class="seating-section">
+          <div class="seating-header">
+            <h3>Seating Spaces</h3>
+            <span class="seating-total">Total: 90 covers</span>
+          </div>
+          <div class="seating-grid">
+            <article class="seating-card">
+              <div class="seating-top">
+                <h4>Main Dining Room</h4>
+                <span class="seats-pill">36 seats</span>
+              </div>
+              <p class="seating-type">Indoor</p>
+              <p class="seating-note">Air-conditioned</p>
+            </article>
+
+            <article class="seating-card">
+              <div class="seating-top">
+                <h4>The Canopy Garden</h4>
+                <span class="seats-pill">28 seats</span>
+              </div>
+              <p class="seating-type">Outdoor</p>
+              <p class="seating-note">Under a fig tree, string lights &middot; Private dining available</p>
+            </article>
+
+            <article class="seating-card">
+              <div class="seating-top">
+                <h4>The Veranda</h4>
+                <span class="seats-pill">14 seats</span>
+              </div>
+              <p class="seating-type">Semi-outdoor</p>
+              <p class="seating-note">Covered, open sides</p>
+            </article>
+
+            <article class="seating-card">
+              <div class="seating-top">
+                <h4>Bar Counter</h4>
+                <span class="seats-pill">6 seats</span>
+              </div>
+              <p class="seating-type">Indoor</p>
+              <p class="seating-note">Walk-in only, open kitchen view</p>
+            </article>
+
+            <article class="seating-card seating-card-accent">
+              <div class="seating-top">
+                <h4>Chef's Table</h4>
+                <span class="seats-pill">6 seats</span>
+              </div>
+              <p class="seating-type">Kitchen</p>
+              <p class="seating-note">Book 7 days ahead</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="section section-reserve" id="reserve">
+      <div class="container reserve-layout">
+        <div class="reserve-intro">
+          <span class="section-tag">05 / Reservations</span>
+          <h2 class="section-heading">Save your seat at the table.</h2>
+          <p>
+            Every reservation request goes directly to our host desk and is logged in our Google Sheet so the team can confirm your table promptly.
+          </p>
+          <ul class="reserve-reminders">
+            <li>We are closed on Mondays.</li>
+            <li>The Bar Counter (6 seats) is walk-in only.</li>
+            <li>Chef's Table requires booking 7 days ahead.</li>
+            <li>Chef's Tasting Menu requires 48-hour advance booking (min. 2 guests).</li>
+          </ul>
+        </div>
+
+        <form class="reserve-form" id="reservation-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-name">Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="res-name" name="name" placeholder="Your full name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="res-phone">Phone No. <span aria-hidden="true">*</span></label>
+              <input type="tel" id="res-phone" name="phone" placeholder="+91 98200 00000" required autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-email">Email <span aria-hidden="true">*</span></label>
+              <input type="email" id="res-email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="res-guests">Number of Guests <span aria-hidden="true">*</span></label>
+              <input type="number" id="res-guests" name="guests" min="1" max="28" value="2" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-date">Preferred Date <span aria-hidden="true">*</span></label>
+              <input type="date" id="res-date" name="preferredDate" required />
+            </div>
+            <div class="form-group">
+              <label for="res-time">Preferred Time <span aria-hidden="true">*</span></label>
+              <select id="res-time" name="preferredTime" required>
+                <option value="">Select a time slot</option>
+                <optgroup label="Lunch (Tue – Sat)">
+                  <option value="12:00 PM (Saturday Lunch)">12:00 PM (Sat only)</option>
+                  <option value="12:30 PM">12:30 PM</option>
+                  <option value="1:00 PM">1:00 PM</option>
+                  <option value="1:30 PM">1:30 PM</option>
+                  <option value="2:00 PM">2:00 PM</option>
+                </optgroup>
+                <optgroup label="Sunday Brunch (11:30 AM – 4 PM)">
+                  <option value="11:30 AM (Sunday Brunch)">11:30 AM</option>
+                  <option value="12:30 PM (Sunday Brunch)">12:30 PM</option>
+                  <option value="1:30 PM (Sunday Brunch)">1:30 PM</option>
+                  <option value="2:30 PM (Sunday Brunch)">2:30 PM</option>
+                </optgroup>
+                <optgroup label="Dinner (Tue – Sat)">
+                  <option value="7:00 PM">7:00 PM</option>
+                  <option value="7:30 PM">7:30 PM</option>
+                  <option value="8:00 PM">8:00 PM</option>
+                  <option value="8:30 PM">8:30 PM</option>
+                  <option value="9:00 PM">9:00 PM</option>
+                  <option value="9:30 PM">9:30 PM</option>
+                </optgroup>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="res-seating">Preferred Seating (Optional)</label>
+            <select id="res-seating" name="seatingPreference">
+              <option value="No preference">No preference</option>
+              <option value="Main Dining Room (Indoor)">Main Dining Room (Indoor, AC)</option>
+              <option value="The Canopy Garden (Outdoor)">The Canopy Garden (Outdoor)</option>
+              <option value="The Veranda (Semi-outdoor)">The Veranda (Semi-outdoor)</option>
+              <option value="Chef's Table (7 days ahead)">Chef's Table (Kitchen, book 7 days ahead)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="res-notes">Any Other Information</label>
+            <textarea
+              id="res-notes"
+              name="otherInfo"
+              rows="3"
+              placeholder="Dietary notes, allergies, Chef's Tasting Menu request (48h notice), or private dining in The Canopy Garden..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+            Request Reservation
+          </button>
+
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="wordmark-text">Happenstance</span>
+        <p>7, Orchard Lane, Near Hiranandani Gardens, Powai, Mumbai — 400 076</p>
+      </div>
+      <div class="footer-meta">
+        <p>Owner &amp; Chef: Jj &nbsp;|&nbsp; <a href="mailto:hello@happenstancepowai.in">hello@happenstancepowai.in</a> &nbsp;|&nbsp; <a href="admin.html">Host Desk</a></p>
+        <p>@happenstancepowai &nbsp;&middot;&nbsp; #Happenstance #HappenstancePowai #AsianDiningMumbai</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
